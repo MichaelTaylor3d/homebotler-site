@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeBotler: your life, handled. Coming soon.</title>
+  <meta name="description" content="HomeBotler is a private AI butler that lives on your own home computer, runs your routines, plans your day, watches your money and remembers everything, with Claude as its brain and your phone as its remote. Coming soon.">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://homebotler.ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://homebotler.ai/">
+  <meta property="og:title" content="HomeBotler: your life, handled.">
+  <meta property="og:description" content="A private AI butler that lives in your home and runs your life. Coming soon.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1455593984172-9f753a2e1ebd?w=1600&amp;q=80&amp;auto=format">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070d'/%3E%3Cpath d='M14 40h36l-3 6H17z' fill='%23d4af69'/%3E%3Cpath d='M18 38a14 14 0 0 1 28 0z' fill='none' stroke='%23d4af69' stroke-width='3'/%3E%3Ccircle cx='32' cy='21' r='3' fill='%236fe3ff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="HomeBotler home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 40h36l-3 6H17z" fill="#d4af69"/><path d="M18 38a14 14 0 0 1 28 0z" fill="none" stroke="#d4af69" stroke-width="3"/><circle cx="32" cy="21" r="3" fill="#6fe3ff"/></svg>
+        <span>Home<b>Botler</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">What it does</a></li>
+        <li><a href="#day">A day</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1455593984172-9f753a2e1ebd?w=1600&amp;q=80&amp;auto=format"
+             srcset="https://images.unsplash.com/photo-1455593984172-9f753a2e1ebd?w=900&amp;q=75&amp;auto=format 900w, https://images.unsplash.com/photo-1455593984172-9f753a2e1ebd?w=1600&amp;q=80&amp;auto=format 1600w"
+             sizes="100vw" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="badge"><i aria-hidden="true"></i>Coming soon</span>
+          <h1 id="hero-title">Your life, <em>handled.</em></h1>
+          <p class="lede">HomeBotler is a private AI butler that lives on a small computer in your home. It runs your routines, plans your day, keeps your health and money on track, reads your inbox and remembers everything, with Claude as its brain and your phone as its remote. It does the work. You keep the final word.</p>
+          <div class="cta">
+            <a class="btn btn-gold" href="#features">See what it does</a>
+            <a class="btn btn-ghost" href="#privacy">How it keeps your secrets</a>
+          </div>
+          <p class="fine">Lives on your machine. Nothing leaves without your yes. One button stops everything.</p>
+        </div>
+
+        <div class="device reveal" role="img" aria-label="Illustration of the HomeBotler phone app showing a sample morning brief, an approval card and a Stop button">
+          <div class="screen" aria-hidden="true">
+            <div class="top"><span id="clock">7:02</span><span>HomeBotler</span></div>
+            <div class="greet">Good morning.</div>
+            <div class="sub">Three things matter today. The rest is handled.</div>
+            <div class="card now">
+              <div class="k">Now</div>
+              <div class="t">Morning brief: clear skies, two meetings, the car is due for service on Friday.</div>
+            </div>
+            <div class="card">
+              <div class="k">Needs your yes</div>
+              <div class="t">Reply to the contractor: "Thursday at 10 works. See you then."</div>
+              <div class="row"><span class="chip yes">Approve</span><span class="chip">Edit</span><span class="chip">Not now</span></div>
+            </div>
+            <div class="card">
+              <div class="k">Money</div>
+              <div class="t">Card payment due in 5 days. Your buffer is healthy. No action needed.</div>
+            </div>
+            <div class="card">
+              <div class="k">Health</div>
+              <div class="t">Morning vitamins. One tap when done.</div>
+            </div>
+            <div class="stop">Stop everything</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANNER ================= -->
+    <div class="banner" role="note" aria-label="Coming soon">
+      <div class="marquee" aria-hidden="true">
+        <span>Coming soon to homebotler.ai</span><span>Your life, handled</span><span>A butler that never sleeps</span><span>Private by design</span><span>Powered by Claude</span>
+        <span>Coming soon to homebotler.ai</span><span>Your life, handled</span><span>A butler that never sleeps</span><span>Private by design</span><span>Powered by Claude</span>
+      </div>
+      <p class="sr-only" style="position:absolute;left:-9999px">HomeBotler is coming soon.</p>
+    </div>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">A home, a remote and a brain.</h2>
+          <p class="lede">Three parts, one butler. The household runs from your own machine, you steer it from your pocket, and Claude does the thinking.</p>
+        </div>
+        <div class="three">
+          <article class="pillar reveal">
+            <img src="https://images.unsplash.com/photo-1735810501831-40892dcfef1e?w=1200&amp;q=80&amp;auto=format" alt="A small desktop computer on a clean white desk" loading="lazy" width="1200" height="900">
+            <div class="body">
+              <div class="n">I. The home</div>
+              <h3>It lives with you.</h3>
+              <p>HomeBotler runs on a small computer in your home, such as a Mac mini, around the clock. Your records, schedules and memory are stored there, on hardware you own, not in someone else's cloud. Its home console is where you set routines and rules.</p>
+            </div>
+          </article>
+          <article class="pillar reveal">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=1200&amp;q=80&amp;auto=format" alt="A hand holding a smartphone beside a front door" loading="lazy" width="1200" height="900">
+            <div class="body">
+              <div class="n">II. The remote</div>
+              <h3>It answers to your phone.</h3>
+              <p>The phone app is your remote: today's plan, the cards that need your yes, a chat with your butler, and the Stop button. It pairs with your home machine over an encrypted, pinned connection, and it still shows what matters when you are offline.</p>
+            </div>
+          </article>
+          <article class="pillar reveal">
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&amp;q=80&amp;auto=format" alt="A friendly white humanoid robot looking toward the camera" loading="lazy" width="1200" height="900">
+            <div class="body">
+              <div class="n">III. The brain</div>
+              <h3>It thinks with Claude.</h3>
+              <p>Claude reads, writes, plans and reasons for HomeBotler. It drafts the reply, builds the plan and spots the pattern, and every change it wants to make waits for you as a card you approve.</p>
+            </div>
+          </article>
+        </div>
+        <p class="flow reveal" aria-label="The flow: something happens, HomeBotler notices, Claude proposes, you approve, it is done">
+          <b>Something happens</b><span class="arrow" aria-hidden="true">&rarr;</span>
+          <b>HomeBotler notices</b><span class="arrow" aria-hidden="true">&rarr;</span>
+          <b>Claude proposes</b><span class="arrow" aria-hidden="true">&rarr;</span>
+          <b>You tap yes</b><span class="arrow" aria-hidden="true">&rarr;</span>
+          <b>Handled</b>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">What it does</span>
+          <h2 id="features-title">Everything a great butler does, and a few things no butler could.</h2>
+          <p class="lede">From the first coffee to the last light off, HomeBotler keeps the whole household in its head, so you don't have to.</p>
+        </div>
+
+        <!-- Routines -->
+        <div class="feature" id="routines">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1662038271111-5b1c0b4157e8?w=1600&amp;q=80&amp;auto=format" alt="A steaming white mug on a wooden table in front of a sunlit window" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Routine &middot; weekdays 6:45</div>Morning brief: weather, your first three commitments, anything due this week, and one thing worth knowing.</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Routines</span>
+            <h3>Set it once. It shows up every time.</h3>
+            <p>Write a routine in plain words in the home console, give it a schedule, and HomeBotler runs it on the dot: a morning brief, an evening check-in, a Friday look at the week ahead, a monthly review of subscriptions. The answer arrives on your phone as one notification that opens one conversation.</p>
+            <ul class="ticks">
+              <li><strong>Any cadence:</strong> every few hours, daily, weekdays or monthly.</li>
+              <li><strong>Run now</strong> whenever you like, with a full history of every run.</li>
+              <li><strong>Catches up</strong> once if the house was asleep, never in a flood.</li>
+              <li><strong>Browser routines</strong> that sign in and fetch what you need, on your own machine.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Day planner -->
+        <div class="feature flip" id="planner">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=1600&amp;q=80&amp;auto=format" alt="A cup of coffee resting on an open planner with a monthly calendar" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Replanned &middot; 12:10</div>Your 2 pm moved to 4. Errands slide to 2, the workout moves to tomorrow morning. Accept?</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Day planner</span>
+            <h3>Your day, built for you. Rebuilt when life happens.</h3>
+            <p>Each morning HomeBotler reads your calendar and the kind of day it is (a workday, a weekend, a holiday, a travel day) and lays out the plan step by step. It always knows what is next. When a meeting moves or you fall behind, it proposes a new plan instead of letting the day fall apart.</p>
+            <ul class="ticks">
+              <li><strong>One next step</strong> at a time, so the day never feels like a wall.</li>
+              <li><strong>Smart step filters:</strong> your routines decide which steps today really needs.</li>
+              <li><strong>Replanning</strong> you accept with one tap, or tweak first.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Health -->
+        <div class="group-head reveal" id="health">
+          <div>
+            <span class="eyebrow">Health</span>
+            <h3>It remembers so your body doesn't have to.</h3>
+          </div>
+          <p>Medications, grooming and workouts become small, timed steps in your day: one tap to log, gentle reminders when you forget, and a clear record for your next appointment.</p>
+        </div>
+        <div class="mini">
+          <article class="reveal">
+            <img src="https://images.unsplash.com/photo-1563213126-a4273aed2016?w=1200&amp;q=80&amp;auto=format" alt="A hand taking a capsule from a weekly pill organizer" loading="lazy" width="1200" height="750">
+            <div class="body">
+              <h4>Medications</h4>
+              <p>Every dose grouped into time slots, one tap per slot, as-needed doses logged with an amount and a time, refill counts that remind you before the bottle runs out, and a tidy summary for your doctor. Changing a dose always asks you first.</p>
+            </div>
+          </article>
+          <article class="reveal">
+            <img src="https://images.unsplash.com/photo-1619451427882-6aaaded0cc61?w=1200&amp;q=80&amp;auto=format" alt="Hands applying lotion from a white pump bottle" loading="lazy" width="1200" height="750">
+            <div class="body">
+              <h4>Grooming</h4>
+              <p>Morning and evening routines as short checklists, treatment cycles that know which nights are which, and recurring appointments booked into the calendar so the next haircut never sneaks up on you.</p>
+            </div>
+          </article>
+          <article class="reveal">
+            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=1200&amp;q=80&amp;auto=format" alt="Two dumbbells and a resistance band on a wooden floor" loading="lazy" width="1200" height="750">
+            <div class="body">
+              <h4>Workouts</h4>
+              <p>Workouts placed where your day has room, logged in a tap, and moved, not dropped, when the day gets away from you.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Money -->
+        <div class="feature" id="money">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?w=1600&amp;q=80&amp;auto=format" alt="A finance planner with budget sheets and a gold pen" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Weekly money review</div>You spent 8% less on dining out. One subscription hasn't been used in 60 days. Keep it, or see how to cancel?</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Money</span>
+            <h3>A calm, honest look at your money, every week.</h3>
+            <p>Connect your bank with a read-only key and HomeBotler keeps a quiet ledger of every account and transaction. Each week it sits you down for a short money review: where it went, what changed, which subscriptions you've forgotten, and how your budgets and buffer are holding up.</p>
+            <ul class="ticks">
+              <li><strong>Read-only bank sync:</strong> it can look, it cannot touch.</li>
+              <li><strong>Labels and budgets</strong> that learn your spending, plus a safety buffer.</li>
+              <li><strong>Recurring charges</strong> found automatically, with a nudge when one stops earning its keep.</li>
+              <li><strong>It never moves money.</strong> Any payment is a suggestion you carry out yourself.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Debt coach -->
+        <div class="feature flip" id="debt">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=1600&amp;q=80&amp;auto=format" alt="A person stacking coins into small piles on a table" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Extra money</div>You have about $180 left this pay cycle after bills and your buffer. Put it toward the card with the highest rate?</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Debt coach</span>
+            <h3>A way out of debt, mapped month by month.</h3>
+            <p>HomeBotler gathers your balances, rates and minimums, reminds you before every due date, and checks after it that the payment landed. Then it runs the numbers both ways and shows you your debt-free date.</p>
+            <div class="plans">
+              <div class="plan"><b>Avalanche</b><small>Highest rate first. Pays the least interest overall.</small></div>
+              <div class="plan"><b>Snowball</b><small>Smallest balance first. Quick wins that keep you going.</small></div>
+            </div>
+            <ul class="ticks">
+              <li><strong>Reminders</strong> five days and one day before each due date.</li>
+              <li><strong>An extra-money card</strong> when your pay cycle leaves room to get ahead.</li>
+              <li><strong>You pick the plan.</strong> Nothing is ever paid without you.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Inbox -->
+        <div class="feature" id="inbox">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1600&amp;q=80&amp;auto=format" alt="A person using a smartphone in front of a laptop in a bright cafe" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">From your inbox</div>The dentist's office asked you to confirm Tuesday 3:30. Add it to the calendar and reply "Confirmed"?</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Inbox</span>
+            <h3>Email, calendar and contacts, in one clear stream.</h3>
+            <p>Your email, calendar and contacts flow into a single pipeline. HomeBotler reads what arrives, pulls out the dates, bills and asks, and turns them into proposed actions: add this event, answer that thread, file this receipt, follow up on that quote. You approve, edit or wave them off.</p>
+            <ul class="ticks">
+              <li><strong>Proposals, not surprises:</strong> nothing is sent or changed without your tap.</li>
+              <li><strong>Bills and due dates</strong> spotted in your mail and handed to the money coach.</li>
+              <li><strong>Drafts in your voice,</strong> ready to send or tweak.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Memory -->
+        <div class="feature flip" id="memory">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1777896067223-9990008a07d7?w=1600&amp;q=80&amp;auto=format" alt="A cozy living room with a large wooden bookshelf and a comfortable sofa" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Recall</div>"When did the roofer say the warranty ends?" &rarr; March, in an email from last spring. Here is the line.</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Memory and recall</span>
+            <h3>It remembers everything, and knows where it heard it.</h3>
+            <p>Every message, document, appointment and conversation becomes part of a personal knowledge graph that lives on your machine. Ask in plain words and HomeBotler finds the answer and shows you its source.</p>
+            <ul class="ticks">
+              <li><strong>A personal CRM</strong> of the people and businesses in your life, kept up to date on its own.</li>
+              <li><strong>Every interaction tracked</strong> per contact and per company: the last call, the open quote, the promised follow-up.</li>
+              <li><strong>Answers with receipts:</strong> each fact names where it came from.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Docs -->
+        <div class="feature" id="docs">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1600&amp;q=80&amp;auto=format" alt="A person signing a paper document with a pen" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Document filed</div>Lease renewal scanned, read and filed. Renewal date added to your calendar. Ready to sign when you are.</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Documents</span>
+            <h3>Paperwork, read, filed and signed.</h3>
+            <p>Snap a letter, forward a PDF or drop in a scan. HomeBotler reads it with OCR, files it where you'd look for it, pulls out the dates and amounts that matter, and links it to the people and bills it concerns.</p>
+            <ul class="ticks">
+              <li><strong>OCR</strong> that turns any page into searchable text.</li>
+              <li><strong>Signing</strong> built in, with your approval each time.</li>
+              <li><strong>Rendering</strong> of clean documents and letters it drafts for you.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Deals -->
+        <div class="feature flip" id="deals">
+          <div class="media reveal">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600&amp;q=80&amp;auto=format" alt="A smiling shopper holding several paper shopping bags" loading="lazy" width="1600" height="1280">
+            <div class="float"><div class="k">Deal found</div>Coffee filters, 3-pack: 22% below the usual price this week. Add to your cart for review?</div>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Deals</span>
+            <h3>It shops around so you don't have to.</h3>
+            <p>Put something on your shopping list and HomeBotler quietly hunts for the best deal: the right size, the right price, from sellers you trust. When it finds one, it brings you a card. Buying is always your call.</p>
+            <ul class="ticks">
+              <li><strong>Price watching</strong> on everything on your list.</li>
+              <li><strong>Proposals only:</strong> it never checks out on its own.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Claude -->
+        <div class="claude reveal" id="claude">
+          <div class="txt">
+            <span class="eyebrow">Works with Claude</span>
+            <h3>Bring your butler into Claude Code and Claude Desktop.</h3>
+            <p>HomeBotler speaks MCP, the open protocol Claude uses for tools. Connect Claude Desktop or Claude Code and ask about your week, your budget or that email from last month, right where you already work. The same rules apply: every write it proposes waits for your yes.</p>
+            <div class="code" aria-label="Example conversation"><span class="c">you &gt;</span> What's on my plate this week, and is anything overdue?
+<span class="c">claude &gt;</span> Four commitments, one bill due Thursday, and a follow-up you promised the landscaper on Monday. Want a draft?</div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1787882224803-f82b3ca18a33?w=1600&amp;q=80&amp;auto=format" alt="A small square computer glowing on a grid of blue and purple light" loading="lazy" width="1600" height="1200">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= A DAY ================= -->
+    <section class="day" id="day" aria-labelledby="day-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">A day with HomeBotler</span>
+          <h2 id="day-title">From the first light to lights out.</h2>
+          <p class="lede">A sample day. Your butler works through all of it; you only see what needs you.</p>
+        </div>
+        <ol class="timeline" style="list-style:none;padding:0">
+          <li class="tl reveal">
+            <div class="tl-img"><img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=1200&amp;q=80&amp;auto=format" alt="A smartphone floating above an open palm by a lake in the morning" loading="lazy" width="1200" height="750"></div>
+            <div>
+              <time datetime="06:45">6:45</time>
+              <h3>The morning brief arrives.</h3>
+              <p>Weather, the day's three priorities and anything due this week, in one calm message before your feet touch the floor.</p>
+              <p class="say">"Good morning. Light day. The only must-do is the 10 o'clock call."</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl-img"><img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=1200&amp;q=80&amp;auto=format" alt="A tidy white home office desk with a grey chair" loading="lazy" width="1200" height="750"></div>
+            <div>
+              <time datetime="09:00">9:00</time>
+              <h3>The inbox is already sorted.</h3>
+              <p>Overnight mail has become four short cards: two replies drafted, one event to add, one receipt filed. Approve, approve, edit, done.</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl-img"><img src="https://images.unsplash.com/photo-1762983870490-63e5ba07105b?w=1200&amp;q=80&amp;auto=format" alt="A modern home office with a computer and plants" loading="lazy" width="1200" height="750"></div>
+            <div>
+              <time datetime="13:30">1:30</time>
+              <h3>A meeting moves. The day adapts.</h3>
+              <p>Your afternoon call slips an hour. HomeBotler proposes a new plan that keeps the workout and moves the errands. One tap.</p>
+              <p class="say">"Moved the errands to 3. Your workout stays at 5."</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl-img"><img src="https://images.unsplash.com/photo-1774415108927-ab76336ca9c8?w=1200&amp;q=80&amp;auto=format" alt="A modern kitchen glowing in warm sunset light" loading="lazy" width="1200" height="750"></div>
+            <div>
+              <time datetime="18:30">6:30</time>
+              <h3>Evening check-in.</h3>
+              <p>What got done, what moved to tomorrow, a reminder for the evening doses, and a heads-up that a card payment is due Friday.</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl-img"><img src="https://images.unsplash.com/photo-1587023705100-8094f8d47e86?w=1200&amp;q=80&amp;auto=format" alt="A dim, quiet bedroom with white linen by the window blinds" loading="lazy" width="1200" height="750"></div>
+            <div>
+              <time datetime="22:00">10:00</time>
+              <h3>Lights out. It keeps watch.</h3>
+              <p>Tomorrow is planned, the house is quiet, and your butler keeps reading, filing and remembering until morning.</p>
+              <p class="say">"Tomorrow is ready. Sleep well."</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PRIVACY ================= -->
+    <section id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap privacy-grid">
+        <div class="media reveal">
+          <img src="https://images.unsplash.com/photo-1587195399841-fc7174360a86?w=1600&amp;q=80&amp;auto=format" alt="A gold padlock standing on a plain white surface" loading="lazy" width="1280" height="1600">
+        </div>
+        <div>
+          <div class="reveal">
+            <span class="eyebrow">Privacy and control</span>
+            <h2 id="privacy-title">Discreet, as every good butler is.</h2>
+            <p class="lede">Your life is not a data set. HomeBotler is built so that the household's secrets stay in the household.</p>
+          </div>
+          <div class="vows">
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+              <h3>On your own machine</h3>
+              <p>Your records live on a computer in your home, not on our servers. We don't run a cloud that holds your life.</p>
+            </div>
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <h3>Nothing leaves without your yes</h3>
+              <p>Every message sent, event added or record changed is a card you approve first. Every write, every time.</p>
+            </div>
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+              <h3>One Stop button</h3>
+              <p>Tap Stop on your phone and everything halts at once: routines, background work, all of it. It always works.</p>
+            </div>
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <h3>Access levels</h3>
+              <p>Medical, money and legal records sit behind their own switches. You decide which ones each connection can see.</p>
+            </div>
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+              <h3>Locked-down connections</h3>
+              <p>Your phone and your home machine pair with encrypted, pinned connections. Strangers on the network get nothing.</p>
+            </div>
+            <div class="vow reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              <h3>It never moves money</h3>
+              <p>Bank access is read-only. Payments and purchases are proposals; you are the one who pays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Questions</span>
+          <h2 id="faq-title">Asked and answered.</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>What exactly is HomeBotler?</summary>
+            <p>A personal AI butler. It runs on a small computer in your home, connects to your email, calendar, contacts, bank (read-only) and documents, and uses Claude to plan, remind, draft and remember. Your phone is the remote you steer it with.</p>
+          </details>
+          <details>
+            <summary>What do I need to run it?</summary>
+            <p>A home computer that stays on, such as a Mac mini, and a smartphone for the app. HomeBotler uses Claude as its brain, so you will also connect your own Claude access during setup.</p>
+          </details>
+          <details>
+            <summary>Where does my data live?</summary>
+            <p>On your own machine. HomeBotler keeps its records, memory and schedules at home. To think, it sends Claude what a task needs; to act in the world, it asks you first.</p>
+          </details>
+          <details>
+            <summary>Can it spend my money?</summary>
+            <p>No. Bank access is read-only, and HomeBotler never makes a payment or a purchase. It shows you what is due, finds the best deal and suggests where extra money should go. Paying is always yours to do.</p>
+          </details>
+          <details>
+            <summary>Will it send emails on my behalf?</summary>
+            <p>Only the ones you approve. Every outgoing message, calendar change or record update arrives as a card first. You can approve it, edit it or dismiss it.</p>
+          </details>
+          <details>
+            <summary>What happens if I want it to stop?</summary>
+            <p>Press Stop in the app. Every routine and background task halts immediately, and nothing restarts until you say so.</p>
+          </details>
+          <details>
+            <summary>Does it work with Claude Code and Claude Desktop?</summary>
+            <p>Yes. HomeBotler is an MCP server, so Claude Desktop and Claude Code can connect to it over a secure, pinned connection and use your butler's knowledge and tools, under the same approval rules.</p>
+          </details>
+          <details>
+            <summary>When can I get it?</summary>
+            <p>Soon. HomeBotler is in active development. Check back at homebotler.ai for the launch.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLOSING ================= -->
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="bg"><img src="https://images.unsplash.com/photo-1789217564386-68baa000cf1c?w=1600&amp;q=80&amp;auto=format" alt="" loading="lazy" width="1600" height="900"></div>
+      <div class="wrap reveal">
+        <span class="badge"><i aria-hidden="true"></i>Coming soon</span>
+        <h2 id="closing-title" style="margin-top:22px">Your butler is <span class="glow">almost ready.</span></h2>
+        <p class="lede" style="margin-inline:auto">HomeBotler is being polished for launch. Come back to homebotler.ai to meet it.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="#top" aria-label="HomeBotler, back to top">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 40h36l-3 6H17z" fill="#d4af69"/><path d="M18 38a14 14 0 0 1 28 0z" fill="none" stroke="#d4af69" stroke-width="3"/><circle cx="32" cy="21" r="3" fill="#6fe3ff"/></svg>
+            <span>Home<b>Botler</b></span>
+          </a>
+          <p style="margin-top:14px">Your life, handled. A private AI butler for your home.</p>
+          <span class="badge soon"><i aria-hidden="true"></i>Coming soon</span>
+          <p style="margin-top:18px;font-size:.82rem">Claude, Claude Code and Claude Desktop are products of Anthropic. Mac mini is a trademark of Apple Inc. HomeBotler is not affiliated with either.</p>
+        </div>
+        <div class="credits">
+          <h2>Photo credits</h2>
+          <ul>
+            <li>Hero: Abigail Keenan on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Home: Mahmudul Hasan on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Remote: Sebastian Scholz (Nuki) on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Brain: Alex Knight on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Routines: Aimee Giles on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Day planner: Estée Janssens on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Medications: Laurynas Me on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Grooming: Nataliya Melnychuk on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Workouts: Kelly Sikkema on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Money: NORTHFOLK on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Debt coach: Towfiqu barbhuiya on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Inbox: Austin Distel on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Memory: Clay Banks on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Documents: Scott Graham on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Deals: freestocks on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Claude: BoliviaInteligente on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>6:45: Neil Soni on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>9:00: James McDonald on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>1:30: Faizur Rehman on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>6:30: Jeremiah Niengor on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>10:00: Susan Q Yin on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Privacy: Michael Chacon on <a href="https://unsplash.com/">Unsplash</a></li>
+            <li>Closing: Firli S on <a href="https://unsplash.com/">Unsplash</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> HomeBotler &middot; homebotler.ai</span>
+        <span>No cookies. No trackers. No forms. Just a butler, coming soon.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
